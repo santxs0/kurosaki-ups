@@ -1,0 +1,74 @@
+ESTILOS DE LUTA
+SanguineArt: 15,00
+GodHuman: 15,00
+Dragon Talor: 8,00
+Eletric claw: 7,00
+SharkMan karatê: 6,50
+SharkMan Karatê V2: 15,00
+
+
+ESPADAS
+Cursed Dual Katana: 10,00 (quest)
+Yama: 5,00
+Tushita: 6,00
+True Triple Katana: 10,00
+Sashi: 3,33
+Oroshi: 3,33
+Shizu: 3,33
+Pole V1: 8,00
+Pole V2: 4,00 (Rumble Fruit não inclusa)
+Mini Yoru: 19,00
+Dragon Heart: 15,00
+Fox Lamp: 10,00
+Foice Sagrada: 7,00
+Shark Anchor: 9,00
+Com Magnetic: 6,50
+Yoru V3: 20,00
+
+
+ITENS
+Dark Coat: 19,00
+Dark Fragment: 5,00
+Kitsune Mask: 7,00
+Kitsune Ribbon: 8,00
+Kitsune Título: 7,00
+Kitsune Aura: 6,00
+Dino Hood: 8,00
+Dragon Egg: 5,00
+Belly: 1,20 cada 1M
+Fragmento: 1,00 cada 1K
+Level: 0,90 cada 100 LV
+Haki Lendário: 4,00 cada
+
+ARMAS
+Dragon Storm: 15,00
+Soul Guitar: 8,00
+Kabucha: 2,50
+Acidum Rifle: 7,00
+Serpent Bow: 4,00
+
+RAÇAS
+Dojo Faixas Full: 13,00
+Draco V1: 10,00
+Cyborg V1: 7,00
+Ghoul V1: 8,00
+
+
+RAÇAS V4
+V4 Full Gear: 15,00
+Sem Fragmentos: 20,00
+1 Gear: 5,00
+Draco V4 Full: 15,00 (Trial 6,00)
+Sem Leviathan: 29,00
+Blue Gear: 5,00
+Mirror Fractal: 6,00
+Rip Indra: 8,00
+
+LEVIATHAN
+Coração do Leviathan: 15,00
+Congelar Hydra: 20,00
+Leviathan Crown: 10,00
+Escudo Leviathan: 23,00
+Barco Leviathan: 15,00
+
+Todos os valores acima podem variar de acordo com os itens necessários.
